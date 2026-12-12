@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ollavarma-create.github.io/sitemap.xml
+Sitemap: https://ollavarma-create.github.io/blog/sitemap.xml

@@ -1,0 +1,23 @@
+# Jari Hiltunen
+
+> Independent personal website and bilingual blog about technology, experimental research, human behaviour and society.
+
+The blog is available in Finnish and English. Article pages are static HTML. Archived articles remain available as historical material and may contain outdated information. Use the original article URLs when citing. This guide is descriptive, not a license or a grant of additional rights.
+
+## Finnish / Suomi
+- [Blog](https://ollavarma-create.github.io/blog/fi/): Latest and featured publications.
+- [Topics](https://ollavarma-create.github.io/blog/fi/topics/): Engineering, research, human and AI, society, history.
+- [Archive](https://ollavarma-create.github.io/blog/fi/archive/): Chronological archive.
+- [About](https://ollavarma-create.github.io/blog/fi/about/): Author profile.
+- [RSS](https://ollavarma-create.github.io/blog/fi/index.xml): Active publications.
+
+## English
+- [Blog](https://ollavarma-create.github.io/blog/en/): Latest and featured publications.
+- [Topics](https://ollavarma-create.github.io/blog/en/topics/): Editorial topic listings.
+- [Archive](https://ollavarma-create.github.io/blog/en/archive/): Chronological archive.
+- [About](https://ollavarma-create.github.io/blog/en/about/): Author profile.
+- [RSS](https://ollavarma-create.github.io/blog/en/index.xml): Active publications.
+
+## Projects and discovery
+- [GitHub](https://github.com/ollavarma-create): Source repositories.
+- [Blog sitemap](https://ollavarma-create.github.io/blog/sitemap.xml): Multilingual sitemap index.
